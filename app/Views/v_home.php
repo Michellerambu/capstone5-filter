@@ -1,9 +1,6 @@
 <?= $this->extend('layout') ?>
 <?= $this->section('content') ?>
 
-<a href="<?= base_url('produk') ?>">ke halaman produk</a><br>
-<a href="<?= base_url('keranjang') ?>">ke halaman keranjang</a>
-
 <!-- Table with stripped rows -->
               <table class="table datatable">
                 <thead>

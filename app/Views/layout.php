@@ -61,7 +61,6 @@ if(uri_string()!=""){
           if($hlm!="Home"){
             ?>
             <li class="breadcrumb-item"><?php echo $hlm?></li>
-            <li class="breadcrumb-item active">Data</li>
             <?php
           }
           ?>
